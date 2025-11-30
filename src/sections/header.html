@@ -1,0 +1,30 @@
+<header id="main-header" class="bg-gradient-to-r from-blue-700 via-indigo-700 to-sky-600 text-white w-full fixed top-0 left-0 z-50 shadow-md transition-all duration-300">
+  <div class="container mx-auto flex justify-between items-center p-5">
+    <h1 class="text-2xl font-bold tracking-wide">TechMend</h1>
+
+    <!-- Menu desktop -->
+    <nav class="hidden md:flex space-x-6">
+      <a href="#about" class="hover:text-sky-200 transition">About</a>
+      <a href="#services" class="hover:text-sky-200 transition">Services</a>
+      <a href="#portfolio" class="hover:text-sky-200 transition">Portfolio</a>
+      <a href="#testimonials" class="hover:text-sky-200 transition">Testimonials</a>
+      <a href="#contact" class="hover:text-sky-200 transition">Contact</a>
+    </nav>
+
+    <!-- Hamburger icon -->
+    <button id="hamburger" class="md:hidden flex flex-col justify-center space-y-1.5 focus:outline-none z-50">
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+      <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+    </button>
+  </div>
+
+  <!-- Menu dropdown -->
+  <nav id="mobile-menu" class="hidden absolute top-full left-0 w-full mt-1 bg-gradient-to-b from-blue-700 via-indigo-700 to-sky-600 text-white rounded-b-2xl shadow-2xl divide-y divide-blue-500 transition-all duration-300 origin-top transform scale-y-0 opacity-0">
+    <a href="#about" class="block py-3 px-6 hover:bg-blue-800 transition rounded-t-2xl">About</a>
+    <a href="#services" class="block py-3 px-6 hover:bg-blue-800 transition">Services</a>
+    <a href="#portfolio" class="block py-3 px-6 hover:bg-blue-800 transition">Portfolio</a>
+    <a href="#testimonials" class="block py-3 px-6 hover:bg-blue-800 transition">Testimonials</a>
+    <a href="#contact" class="block py-3 px-6 hover:bg-blue-800 transition rounded-b-2xl">Contact</a>
+  </nav>
+</header>
